@@ -84,3 +84,6 @@ x64/
 
 # SFML laddas ner lokalt med setup-sfml.ps1 och checkas inte in
 external/SFML/
+
+# macOS
+.DS_Store
