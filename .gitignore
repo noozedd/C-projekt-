@@ -66,6 +66,21 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
-.vs/ 
+.vs/
 .vscode/
 .idea/
+
+# Visual Studio
+x64/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.tlog
+*.idb
+
+# SFML laddas ner lokalt med setup-sfml.ps1 och checkas inte in
+external/SFML/
