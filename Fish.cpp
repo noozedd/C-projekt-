@@ -7,5 +7,8 @@ Fish::Fish(std::string name, double weight, int points) : WaterItem(name, weight
 void Fish::onCatch(Player& player){}
 
 int Fish::getPoints() {
-	return points; 
+	return this->points;
 }
+
+
+
