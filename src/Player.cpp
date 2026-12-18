@@ -52,4 +52,5 @@ void Player::sortCatchByWeight()
 
 void Player::addScore(int amount)
 {
+	this->score += amount;
 }
