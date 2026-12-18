@@ -4,7 +4,7 @@
 #include "WaterItem.h" 
 
 class WaterItem;
-
+class Player; 
 
 class Fish{
 
