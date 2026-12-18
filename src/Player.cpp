@@ -11,12 +11,12 @@ class FishingRod;
 
 
 
-Player::Player(std::string name, int score, FishingRod* rod, std::vector<std::unique_ptr<WaterItem>> inventory)
+Player::Player(std::string name) : name(name), score(0), rod("Wooden Rod", 15)
 {
-	this->name = name;
-	this->score = score;
-	this->rod = rod;
-	this->inventory = std::move(inventory);
+
+	
+	
+	
 }
 
 void Player::addCatch(std::unique_ptr<WaterItem> item)
@@ -35,6 +35,19 @@ void Player::addCatch(std::unique_ptr<WaterItem> item)
 
 void Player::sortCatchByWeight()
 {
+	int n = this->inventory.size();
+
+	for (int i = 0; i < n - 1; i++)
+	{
+		for (int j = 0; j < n - 1; j++)
+		{
+			if (this->inventory[j]->getWeight() < this->inventory[j + 1]->getWeight()) {
+				
+				std::swap(this->inventory[j], this->inventory[j + 1]);
+			}
+		}
+	}
+
 }
 
 void Player::addScore(int amount)

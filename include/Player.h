@@ -1,4 +1,6 @@
 #pragma once
+#include "WaterItem.h"
+#include "../FishingRod.h"
 #include <string>
 #include <vector>
 #include <memory>
@@ -13,7 +15,7 @@ class Player {
 private:
 	std::string name;
 	int score;
-	FishingRod* rod;
+	FishingRod rod;
 	std::vector<std::unique_ptr<WaterItem>> inventory;
 	
 
@@ -21,7 +23,7 @@ private:
 
 public:
 
-	Player(std::string name, int score, FishingRod* rod, std::vector<std::unique_ptr<WaterItem >> inventory);
+	Player(std::string name);
 
 	void addCatch(std::unique_ptr<WaterItem> item);
 	void sortCatchByWeight();

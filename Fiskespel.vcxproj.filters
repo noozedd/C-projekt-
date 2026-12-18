@@ -14,9 +14,24 @@
     <ClCompile Include="src\main.cpp">
       <Filter>src</Filter>
     </ClCompile>
+    <ClCompile Include="src\Player.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\WaterItem.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="FishingRod.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\Player.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\WaterItem.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="FishingRod.h">
       <Filter>include</Filter>
     </ClInclude>
   </ItemGroup>
